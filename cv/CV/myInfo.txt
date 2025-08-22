@@ -1,0 +1,6 @@
+Prénom : Pierre
+Nom : Werstegen
+Date de naissance : 12-03-1900
+email : cocololo@gmail.com
+
+adresse : Rue de la station, 1 1000 Bruxelles
